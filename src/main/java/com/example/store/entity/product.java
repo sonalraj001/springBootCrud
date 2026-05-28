@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.List;
 
 @Data
@@ -39,7 +40,7 @@ public class product {
     @OneToMany(mappedBy = "product")
     private List<OrderItem> orderItem;
 
-    int createdAt;
-    int updatedAt;
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
 
 }
